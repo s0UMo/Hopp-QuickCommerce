@@ -1,0 +1,320 @@
+{
+  "hopp_categories": [
+    {
+      "name": "Fruits & Veggies",
+      "slug": "fruits-veggies",
+      "product_count": 68,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/15/29e69047-c75f-4d4f-aff4-9b1c3e740ba1_14874_1.png",
+      "local_image": "categories/fruits-veggies.jpg"
+    },
+    {
+      "name": "Dairy & Bakery",
+      "slug": "dairy-bakery",
+      "product_count": 37,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/17/3b1f6d13-45b4-4ddf-a5ac-5da536ccfa4c_OB0LWJ1Y06_MN_17122025.png",
+      "local_image": "categories/dairy-bakery.png"
+    },
+    {
+      "name": "Snacks & Munchies",
+      "slug": "snacks-munchies",
+      "product_count": 195,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/11/27/9ecfc343-5826-4bf6-9e36-b66110a85c74_922865_1.png",
+      "local_image": "categories/snacks-munchies.jpg"
+    },
+    {
+      "name": "Cold Drinks",
+      "slug": "cold-drinks",
+      "product_count": 29,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/5/4/3f1b12b7-dc53-4eac-860d-a68abc0c7f7e_NPI-128454_1_20260504_110318.png",
+      "local_image": "categories/cold-drinks.png"
+    },
+    {
+      "name": "Instant Food",
+      "slug": "instant-food",
+      "product_count": 119,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/2/14/1314e86d-eb5b-40b2-9641-4aceef71ef76_NPI-099765_1.png",
+      "local_image": "categories/instant-food.png"
+    },
+    {
+      "name": "Personal Care",
+      "slug": "personal-care",
+      "product_count": 85,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/17/e1a23c17-f777-4ef9-9df5-0f52ea01fcb5_61396_1.png",
+      "local_image": "categories/personal-care.jpg"
+    }
+  ],
+  "instamart_categories": [
+    {
+      "name": "Fresh Vegetables",
+      "slug": "fresh-vegetables",
+      "hopp_category": "Fruits & Veggies",
+      "product_count": 31,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/15/29e69047-c75f-4d4f-aff4-9b1c3e740ba1_14874_1.png",
+      "local_image": "categories/instamart/fresh-vegetables.jpg"
+    },
+    {
+      "name": "Fresh Fruits",
+      "slug": "fresh-fruits",
+      "hopp_category": "Fruits & Veggies",
+      "product_count": 16,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/9/18/77f669b6-c0b6-4437-8256-7ec74825bd0a_963138.png",
+      "local_image": "categories/instamart/fresh-fruits.jpg"
+    },
+    {
+      "name": "Dairy Bread and Eggs",
+      "slug": "dairy-bread-and-eggs",
+      "hopp_category": "Dairy & Bakery",
+      "product_count": 25,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/17/3b1f6d13-45b4-4ddf-a5ac-5da536ccfa4c_OB0LWJ1Y06_MN_17122025.png",
+      "local_image": "categories/instamart/dairy-bread-and-eggs.png"
+    },
+    {
+      "name": "Ice Creams and Frozen Desserts",
+      "slug": "ice-creams-and-frozen-desserts",
+      "hopp_category": "Instant Food",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/2/14/1314e86d-eb5b-40b2-9641-4aceef71ef76_NPI-099765_1.png",
+      "local_image": "categories/instamart/ice-creams-and-frozen-desserts.png"
+    },
+    {
+      "name": "Tea Coffee and Milk Drinks",
+      "slug": "tea-coffee-and-milk-drinks",
+      "hopp_category": "Cold Drinks",
+      "product_count": 16,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/5/4/3f1b12b7-dc53-4eac-860d-a68abc0c7f7e_NPI-128454_1_20260504_110318.png",
+      "local_image": "categories/instamart/tea-coffee-and-milk-drinks.png"
+    },
+    {
+      "name": "Sauces and Spreads",
+      "slug": "sauces-and-spreads",
+      "hopp_category": "Instant Food",
+      "product_count": 16,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2025/4/2/b55f4719-4eea-4362-8265-0cef8d9de59e_599636.png",
+      "local_image": "categories/instamart/sauces-and-spreads.png"
+    },
+    {
+      "name": "Sweet Corner",
+      "slug": "sweet-corner",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/11/27/9ecfc343-5826-4bf6-9e36-b66110a85c74_922865_1.png",
+      "local_image": "categories/instamart/sweet-corner.jpg"
+    },
+    {
+      "name": "Skincare",
+      "slug": "skincare",
+      "hopp_category": "Personal Care",
+      "product_count": 34,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/17/e1a23c17-f777-4ef9-9df5-0f52ea01fcb5_61396_1.png",
+      "local_image": "categories/instamart/skincare.jpg"
+    },
+    {
+      "name": "Vitamins & Supplements",
+      "slug": "vitamins-supplements",
+      "hopp_category": "Personal Care",
+      "product_count": 13,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/18/27d1b0d5-8bda-4665-9982-4bb675c409da_W6OHADK6RZ_MN_18122025.png",
+      "local_image": "categories/instamart/vitamins-supplements.png"
+    },
+    {
+      "name": "OTC & Relief",
+      "slug": "otc-relief",
+      "hopp_category": "Personal Care",
+      "product_count": 1,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/18/f2eafc97-4f92-4f2c-a1cb-41db525c2ec1_MVY0D100U7_MN_18122025.png",
+      "local_image": "categories/instamart/otc-relief.png"
+    },
+    {
+      "name": "Diapers & Wipes",
+      "slug": "diapers-wipes",
+      "hopp_category": "Personal Care",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/2/18/20dbb387-942d-4357-b6e0-2b3b68870fe9_P1VR16Z1WQ_MN_18022026.png",
+      "local_image": "categories/instamart/diapers-wipes.png"
+    },
+    {
+      "name": "Home and Kitchen",
+      "slug": "home-and-kitchen",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/11/27/340bc67e-eb4c-4948-933a-6c4eaf30b905_852959_1.png",
+      "local_image": "categories/instamart/home-and-kitchen.jpg"
+    },
+    {
+      "name": "Toys and Stationery",
+      "slug": "toys-and-stationery",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/5/21/1b88c09b-6fdb-49f9-ba7f-e4c9498b70e2_672749.jpg",
+      "local_image": "categories/instamart/toys-and-stationery.jpg"
+    },
+    {
+      "name": "Sports and Fitness",
+      "slug": "sports-and-fitness",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/6/29/af52ddc3-e16d-4214-b12b-d7e67c0e1197_83456.jpg",
+      "local_image": "categories/instamart/sports-and-fitness.jpg"
+    },
+    {
+      "name": "Chips and Namkeens",
+      "slug": "chips-and-namkeens",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 27,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/2/1eee554c-0abe-4258-996a-04e80cdfc51e_297695_1.png",
+      "local_image": "categories/instamart/chips-and-namkeens.png"
+    },
+    {
+      "name": "Chocolates",
+      "slug": "chocolates",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/18/1dc3bb43-1457-42a5-b2c1-826ec449a316_5906_1.png",
+      "local_image": "categories/instamart/chocolates.png"
+    },
+    {
+      "name": "Biscuits and Cakes",
+      "slug": "biscuits-and-cakes",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 21,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/12/9/c3be5110-00bc-44ef-868b-c28ee19b21de_489765_1.png",
+      "local_image": "categories/instamart/biscuits-and-cakes.png"
+    },
+    {
+      "name": "Frozen Food",
+      "slug": "frozen-food",
+      "hopp_category": "Instant Food",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/10/5/0052f67c-26e5-4967-a4a2-b90d853e5b6d_NPI-170700_1_20261005_055623.png",
+      "local_image": "categories/instamart/frozen-food.png"
+    },
+    {
+      "name": "Dry Fruits and Seeds Mix",
+      "slug": "dry-fruits-and-seeds-mix",
+      "hopp_category": "Fruits & Veggies",
+      "product_count": 21,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/11/9/ae493e33-e2d5-4ca0-868f-ab821586d1b1_83646_1.png",
+      "local_image": "categories/instamart/dry-fruits-and-seeds-mix.jpg"
+    },
+    {
+      "name": "Men's Grooming",
+      "slug": "men-s-grooming",
+      "hopp_category": "Personal Care",
+      "product_count": 1,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/9/7/79e3c239-57a4-4c28-9e29-436ae7c1b922_4271491_acc8fc7f-10a6-4bd9-85c9-3eb8b46ce156.png",
+      "local_image": "categories/instamart/men-s-grooming.jpg"
+    },
+    {
+      "name": "Hair Care",
+      "slug": "hair-care",
+      "hopp_category": "Personal Care",
+      "product_count": 17,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/9/7/2436d6dd-b571-4e97-bc8a-8d831d39f376_571258_1_MN_000f2229-97d9-4898-ae87-ce944c2112ba.png",
+      "local_image": "categories/instamart/hair-care.jpg"
+    },
+    {
+      "name": "Puja Store",
+      "slug": "puja-store",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2024/8/7/60880210-633c-48d0-a95b-46a8b3a3c587_828516_1.png",
+      "local_image": "categories/instamart/puja-store.png"
+    },
+    {
+      "name": "Cleaners and Repellents",
+      "slug": "cleaners-and-repellents",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/9/8/5823e262-180a-4e79-9468-78f5cc15d43c_H1_MN_c702b620-7f20-43a3-9537-02d904dbfefc.png",
+      "local_image": "categories/instamart/cleaners-and-repellents.jpg"
+    },
+    {
+      "name": "Electronics and Appliances",
+      "slug": "electronics-and-appliances",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/7/17/278d6740-4012-4f36-98db-577c40f52bfd_01_MN_fb4143a1-dccd-4a88-8e43-ae128fc8e063.jpg",
+      "local_image": "categories/instamart/electronics-and-appliances.png"
+    },
+    {
+      "name": "Fashion",
+      "slug": "fashion",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 15,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2024/12/10/78eaf217-3980-48e8-9b60-a0c8237b0aa2_223128_1.png",
+      "local_image": "categories/instamart/fashion.jpg"
+    },
+    {
+      "name": "Atta Rice and Dal",
+      "slug": "atta-rice-and-dal",
+      "hopp_category": "Instant Food",
+      "product_count": 9,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/11/16/304cb069-2af0-46b1-9f51-0b59b06d78b5_Uplife-Quinoa-500g-frnt_MN_1aea8d9e-b43b-40f0-be7d-c505ed568e94.jpg",
+      "local_image": "categories/instamart/atta-rice-and-dal.jpg"
+    },
+    {
+      "name": "Cereals and Breakfast",
+      "slug": "cereals-and-breakfast",
+      "hopp_category": "Instant Food",
+      "product_count": 16,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/1/28/26e80cd2-5349-4a44-aa8d-0d5da0c82a76_NPI-092861_1_20260128_052821.png",
+      "local_image": "categories/instamart/cereals-and-breakfast.png"
+    },
+    {
+      "name": "Oils and Ghee",
+      "slug": "oils-and-ghee",
+      "hopp_category": "Instant Food",
+      "product_count": 29,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/2/18/825e8377-3c59-481c-a127-2d326c8eb700_UU1K86A8RY_MN_18022026.png",
+      "local_image": "categories/instamart/oils-and-ghee.png"
+    },
+    {
+      "name": "Masalas",
+      "slug": "masalas",
+      "hopp_category": "Instant Food",
+      "product_count": 11,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/18/b55c9434-da3c-4b8c-9f25-4d42e93a1994_GL9DHXNGHT_MN_18122025.png",
+      "local_image": "categories/instamart/masalas.png"
+    },
+    {
+      "name": "Noodles Pasta Vermicelli",
+      "slug": "noodles-pasta-vermicelli",
+      "hopp_category": "Instant Food",
+      "product_count": 8,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/18/ba86392e-258f-4e79-88dc-39a7845a1f43_5BC3Q2SB4Q_MN_18122025.png",
+      "local_image": "categories/instamart/noodles-pasta-vermicelli.png"
+    },
+    {
+      "name": "Cold Drinks and Juices",
+      "slug": "cold-drinks-and-juices",
+      "hopp_category": "Cold Drinks",
+      "product_count": 13,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2025/12/20/c10025f1-3745-4c5c-bfec-9d51d6eeb3f7_642_1.png",
+      "local_image": "categories/instamart/cold-drinks-and-juices.png"
+    },
+    {
+      "name": "Meat and Seafood",
+      "slug": "meat-and-seafood",
+      "hopp_category": "Dairy & Bakery",
+      "product_count": 12,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/11/19/76ba848a-d274-44cf-9499-bb0576ed9ab5_ChickenShawarmaSpread_MN_0f87c935-8946-4094-98e4-1aef38549957.jpeg",
+      "local_image": "categories/instamart/meat-and-seafood.png"
+    },
+    {
+      "name": "Makeup",
+      "slug": "makeup",
+      "hopp_category": "Personal Care",
+      "product_count": 4,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2024/11/28/8a2141ae-9af4-454c-9d3d-1534633ea62d_334767_3.png",
+      "local_image": "categories/instamart/makeup.jpg"
+    },
+    {
+      "name": "Pet Supplies",
+      "slug": "pet-supplies",
+      "hopp_category": "Snacks & Munchies",
+      "product_count": 12,
+      "image_url": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2026/9/25/fc7d33e3-74d5-4354-8ce9-df94fb048a8f_1_MN_044953d5-b561-42a3-9388-b3c5c2254e9f.jpg",
+      "local_image": "categories/instamart/pet-supplies.png"
+    }
+  ]
+}

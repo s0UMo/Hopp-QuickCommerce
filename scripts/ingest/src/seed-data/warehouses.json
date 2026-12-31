@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Hopp Dark Store — Indiranagar",
+    "address": "100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
+    "lat": 12.9784,
+    "lng": 77.6408,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Koramangala",
+    "address": "80 Feet Road, 4th Block, Koramangala, Bengaluru 560034",
+    "lat": 12.9352,
+    "lng": 77.6245,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Rajarhat & New Town",
+    "address": "Action Area I, Major Arterial Road, New Town, Rajarhat, Kolkata 700156",
+    "lat": 22.5867,
+    "lng": 88.4596,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Salt Lake Sector V",
+    "address": "EP & GP Block, Sector V, Bidhannagar, Kolkata 700091",
+    "lat": 22.5726,
+    "lng": 88.4319,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Park Street",
+    "address": "Park Street, Mullick Bazar, Taltala, Kolkata 700016",
+    "lat": 22.5519,
+    "lng": 88.3532,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Ballygunge",
+    "address": "Gariahat Road, Ballygunge Phari, Kolkata 700019",
+    "lat": 22.5267,
+    "lng": 88.3665,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Tollygunge",
+    "address": "Netaji Subhash Chandra Bose Road, Tollygunge, Kolkata 700040",
+    "lat": 22.4956,
+    "lng": 88.3454,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Behala",
+    "address": "Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "lat": 22.4987,
+    "lng": 88.3112,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Dum Dum",
+    "address": "Jessore Road, Nagerbazar, Dum Dum, Kolkata 700074",
+    "lat": 22.6225,
+    "lng": 88.4196,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Shyambazar",
+    "address": "Bidhan Sarani, Shyambazar 5-Point Crossing, Kolkata 700004",
+    "lat": 22.6014,
+    "lng": 88.3736,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Garia",
+    "address": "Garia Main Road, Patuli, Kolkata 700084",
+    "lat": 22.4675,
+    "lng": 88.3792,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Howrah Maidan",
+    "address": "Grand Trunk Road, Howrah Maidan, Howrah 711101",
+    "lat": 22.5839,
+    "lng": 88.3292,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Kalyani",
+    "address": "Central Park, B Block, Kalyani, West Bengal 741235",
+    "lat": 22.9751,
+    "lng": 88.4345,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Bally",
+    "address": "Grand Trunk Road, Bally Bazar, Howrah, West Bengal 711201",
+    "lat": 22.6486,
+    "lng": 88.3414,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Bandel",
+    "address": "Bandel Station Road, Hooghly, West Bengal 712123",
+    "lat": 22.9277,
+    "lng": 88.3788,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Chandannagar",
+    "address": "Grand Trunk Road, Bagbazar, Chandannagar, West Bengal 712136",
+    "lat": 22.8671,
+    "lng": 88.3674,
+    "is_active": true
+  },
+  {
+    "name": "Hopp Dark Store — Barrackpore",
+    "address": "Barrackpore Trunk Road, Chiriamore, Barrackpore, West Bengal 700120",
+    "lat": 22.7674,
+    "lng": 88.3883,
+    "is_active": true
+  }
+]

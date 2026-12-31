@@ -1,0 +1,30 @@
+[
+  {
+    "sku": "HOPP-FALLBACK-001",
+    "title": "Nandini GoodLife Toned Milk",
+    "brand": "Nandini",
+    "category": "Dairy & Bakery",
+    "description": "UHT treated toned milk tetra pack.",
+    "unit": "1 L",
+    "price_inr": 68,
+    "mrp_inr": 72,
+    "stock_qty": 60,
+    "image_urls": [],
+    "source_platform": "seed",
+    "metadata": {}
+  },
+  {
+    "sku": "HOPP-FALLBACK-002",
+    "title": "Ratnagiri Alphonso Mangoes",
+    "brand": "Hopp Fresh",
+    "category": "Fruits & Veggies",
+    "description": "Naturally ripened Alphonso mangoes.",
+    "unit": "500 g",
+    "price_inr": 149,
+    "mrp_inr": 189,
+    "stock_qty": 35,
+    "image_urls": [],
+    "source_platform": "seed",
+    "metadata": {}
+  }
+]
